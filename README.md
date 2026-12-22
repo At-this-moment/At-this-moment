@@ -37,6 +37,6 @@
     <td align="center"><a href="https://github.com/At-this-moment/Project-L"><strong>Project L</strong></a></td>
     <td align="center"><a href="https://github.com/At-this-moment/Attendly"><strong>Attendly</strong></a></td>
     <td align="center"><a href="https://equation.mx"><strong>Equation</strong></a></td>
-    <td align="center"><a href="https://dlguswo.com/"><strong>TRAUMA</strong></a></td>
+    <td align="center"><a href="https://github.com/At-this-moment/TRAUMA"><strong>TRAUMA</strong></a></td>
   </tr>
 </table>
